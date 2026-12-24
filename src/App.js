@@ -240,7 +240,7 @@ function BingoPage() {
         <div className="brand">
           <div className="brand-mark">B</div>
           <div>
-            <h1>Bingo <span>Master</span></h1>
+            <h1>Bingo <span>Lucas</span></h1>
             <p>Painel do sorteador</p>
           </div>
         </div>

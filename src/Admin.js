@@ -123,7 +123,7 @@ function AdminLayout() {
   return (
     <div className="admin-shell">
       <aside className="admin-sidebar">
-        <div className="admin-brand"><div className="brand-mark">B</div><strong>Bingo Master</strong></div>
+        <div className="admin-brand"><div className="brand-mark">B</div><strong>Bingo Lucas</strong></div>
         <nav>
           <Link to="/admin/painel">Visão geral</Link>
           <Link to="/admin/bingos">Bingos</Link>
